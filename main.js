@@ -6,7 +6,7 @@
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
   const SITES = {
-    kryga: { name: 'KRYGA', url: 'https://dynkokirilo-byte.github.io/kryga-store/' },
+    mara: { name: 'MARA', url: 'https://dynkokirilo-byte.github.io/mara-gym/' },
     richart: { name: 'Rich Art', url: 'https://dynkokirilo-byte.github.io/rich-art/?lang=uk' },
     christmas: { name: 'The History of Christmas', url: 'https://dynkokirilo-byte.github.io/history-of-christmas/' },
   };

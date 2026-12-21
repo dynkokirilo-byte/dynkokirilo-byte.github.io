@@ -113,7 +113,7 @@ html.js .stack:not(.is-done) .win--c { transition-delay: .29s; }
 .proj__note a:hover { text-decoration-color: currentColor; }
 
 /* назви робіт їхніми рідними шрифтами */
-.proj--kryga h2 { font-family: 'Archivo', var(--f); font-stretch: 125%; font-weight: 800; letter-spacing: -.01em; }
+.proj--mara h2 { font-family: 'Grenze Gotisch', Georgia, serif; font-weight: 800; letter-spacing: 0; }
 .proj--richart h2 { font-family: 'Unbounded', var(--f); font-weight: 600; letter-spacing: -.02em; }
 .proj--christmas h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 800; letter-spacing: -.02em; }
 
@@ -133,7 +133,7 @@ html.js .stack:not(.is-done) .win--c { transition-delay: .29s; }
 .phone:hover .hint, .phone:focus-visible .hint { opacity: 1; transform: translate(-50%, 0); }
 
 /* теми робіт: кольори з самих сайтів */
-.proj--kryga { --pbg: #eaf1f4; --pfg: #0f1215; --pmuted: #55606a; --pmuted2: #333b42; --pline: rgba(15, 18, 21, .16); --acc: #0f1215; --acc-ink: #fff; --dot: #ff4d17; }
+.proj--mara { --pbg: #f2f0ec; --pfg: #0b0b0c; --pmuted: #5d5a55; --pmuted2: #34322f; --pline: rgba(11, 11, 12, .16); --acc: #0b0b0c; --acc-ink: #ece6da; --dot: #c3172a; }
 .proj--richart { --pbg: #0b0a08; --pfg: #f4ecdc; --pmuted: #a99e8a; --pmuted2: #d6ccb9; --pline: rgba(226, 192, 122, .32); --acc: linear-gradient(180deg, #f2da9e, #c9a35a); --acc-ink: #19140b; --dot: #e2c07a; --frame-line: rgba(226, 192, 122, .22); }
 .proj--richart .btn--accent { background: var(--acc); }
 .proj--christmas { --pbg: #0f2a24; --pfg: #f7f1e3; --pmuted: #a3bcb1; --pmuted2: #d5dfd7; --pline: rgba(247, 241, 227, .22); --acc: #f2c14e; --acc-ink: #1f1a0b; --dot: #e0434f; --frame-line: rgba(247, 241, 227, .14); }
@@ -165,7 +165,7 @@ html.js .proj__media.is-in .phone:hover { transform: translateY(-8px); transitio
 .vtab:hover, .vdev button:hover { color: #fff; }
 .vtab[aria-selected="true"], .vdev button[aria-pressed="true"] { background: #fff; color: #111214; }
 .vdot { width: 8px; height: 8px; border-radius: 50%; background: var(--vdot); }
-.vtab[data-site="kryga"] { --vdot: #ff4d17; }
+.vtab[data-site="mara"] { --vdot: #c3172a; }
 .vtab[data-site="richart"] { --vdot: #e2c07a; }
 .vtab[data-site="christmas"] { --vdot: #e0434f; }
 .vtools { display: flex; align-items: center; gap: 8px; }
